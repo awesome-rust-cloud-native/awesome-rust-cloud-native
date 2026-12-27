@@ -44,6 +44,7 @@ Thank you!
 - **[kube-rs/version-rs](https://github.com/kube-rs/version-rs)**: example Kubernetes reflector and web server
 - **[kubewarden/policy-server](https://github.com/kubewarden/policy-server)**: webhook server that evaluates WebAssembly policies to validate Kubernetes requests
 - **[linkerd/linkerd2-proxy](https://github.com/linkerd/linkerd2-proxy)**: a purpose-built proxy for the Linkerd service mesh
+- **[logicplanes/kaeso](https://github.com/logicplanes/kaeso)**: MIT Rust self-hosted AI gateway with documented Kubernetes and cloud deploys
 - **[openebs/mayastor](https://github.com/openebs/mayastor)**: A cloud native declarative data plane in containers for containers
 - **[ops0-ai/oxid](https://github.com/ops0-ai/oxid)**: infrastructure as code engine that runs Terraform and OpenTofu configurations, with a state row and lock per resource in SQLite or PostgreSQL
 - **[rancher-sandbox/lockc](https://github.com/rancher-sandbox/lockc)**: eBPF-based MAC security audit for container workloads
