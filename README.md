@@ -29,6 +29,7 @@ Thank you!
 
 - **[100monkeys-ai/aegis-orchestrator](https://github.com/100monkeys-ai/aegis-orchestrator)**: AEGIS by 100monkeys.ai, a self-hosted orchestrator that runs autonomous agents in isolated, policy-enforced runtimes with durable FSM state (AGPL-3.0, in beta)
 - **[apache/incubator-teaclave](https://github.com/apache/incubator-teaclave)**: open source universal secure computing platform, making computation on privacy-sensitive data safe and simple
+- **[apenugon/chronovm](https://chronovm.com)**: Rust-built KVM microVM sandbox cloud for parallel AI agent swarms, featuring sub-85ms cold starts, CoW instant forks, 32-vCPU burst SMP, and open-proof public SDKs, MCP server, and reproducible benchmarks
 - **[bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket)**: an operating system designed for hosting containers
 - **[brekkylab/virtx](https://github.com/brekkylab/virtx)**: open source microVM runtime that runs disposable Linux VMs from Rust, Python or Node.js code, with no Docker or daemon
 - **[containers/krunvm](https://github.com/containers/krunvm)**: manage lightweight VMs created from OCI images
